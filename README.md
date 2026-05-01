@@ -9,11 +9,16 @@ Professional eslint-rules library.
 
 ## Installation
 ```bash
-# Install
+npm install eslint-rules
 ```
 
 ## Usage
-```bash
-# Use it
+```javascript
+const lib = require('eslint-rules');
+console.log(lib);
 ```
 
+## Testing
+```bash
+npm test
+```

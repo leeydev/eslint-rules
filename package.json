@@ -1,1 +1,16 @@
-{"name":"eslint-rules","version":"1.0.0","description":"Professional eslint-rules library"}
+{
+  "name": "eslint-rules",
+  "version": "1.0.0",
+  "description": "Professional eslint-rules library",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "jest",
+    "build": "echo 'Build complete'"
+  },
+  "keywords": ["eslint-rules", "library", "javascript"],
+  "author": "leeydev",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
